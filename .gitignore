@@ -1,0 +1,26 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python virtual environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Runtime and generated output
+.streamlit/
+*.log
+images/
+history_of_ai_from_2022_to_2026_a_5-year_news_roundup.md
+how_ai_will_impact_software_engineer_jobs_in_2027_trends_and_future_outlook.md
+the_evolution_of_ai_a_news_roundup_from_2022_to_2026.md
+the_future_of_software_engineering_jobs_in_2027_navigating_the_impact_of_ai.md
+
+# OS/editor files
+.DS_Store
+Thumbs.db
